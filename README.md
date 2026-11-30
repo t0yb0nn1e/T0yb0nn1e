@@ -1,114 +1,61 @@
+# 🎀 ୨୧ Welcome to my little world! ୨୧
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:191970,50:4169E1,100:9370DB&text=WELCOME%20TO%20MY%20SHOW!&fontColor=FFFFFF&fontSize=40&fontAlignY=45&animation=fadeIn&desc=୨୧%20A%20little%20bit%20of%20magic%20and%20mayhem%20୨୧&descAlignY=65&descSize=15"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BDE0FE,50:CDB4DB,100:FFC8DD&height=220&section=header&text=HELLO%20THERE!&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=welcome%20to%20my%20little%20corner%20%F0%9F%92%99&descAlignY=60&descSize=17"/>
 
-<img src="https://media.tenor.com/2roX3uxz_68AAAAC/toy-bonnie.gif" width="210" alt="Toy Bonnie"/>
+# 💙 Hi! I'm [maria!] 🎀
 
-# 💙 Hey there, I'm [MARIA!!/toybonnie]! 💜
+**୨୧ A little developer with a lot of imagination ୨୧**
 
-### `★ Welcome to my little corner of the internet ★`
+🐰 Toy Bonnie enthusiast • 🎮 Gamer • 💻 Developer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=18&duration=3000&pause=1000&color=6495ED&center=true&vCenter=true&width=500&lines=Welcome+to+the+show!;Just+a+little+bit+of+chaos...;Coding+with+Toy+Bonnie!;Stay+a+while...+%3C3)](https://git.io/typing-svg)
+✨ `dreaming` `coding` `creating` ✨
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=4169E1&style=for-the-badge&label=VISITORS)
+![Visitors](https://komarev.com/ghpvc/?username=t0yb0nn1e&color=CDB4DB&style=flat-square&label=VISITORS)
 
 </div>
 
 ---
 
-## 🎀 ୨୧ ABOUT ME
+## 🧸 About Me
 
-```yaml
-name: [maria!]
-nickname: [froggy/toy Bonnie]
-favorite_animatronic: Toy Bonnie 💙
-personality: Cute but a little chaotic
-current_status: Exploring the digital world
-hobbies:
-  - crafter critter
-  - Gaming
-  - Listening to music
-  - FNAF
-  - Creating things
-mood: Somewhere between adorable and terrifying
-```
+- 💙 Favorite animatronic: Toy Bonnie!/foxy!
+- 🎀 I love cute aesthetics and pastel colors
+- 🎮 Huge FNAF fan
+- 💻 Learning new things and making projects
+- 🌷 Welcome to my little digital playground!
 
-> "Why hello there! Ready for another adventure?" 💙
-
-## 🐰 THE ARCADE
+## 🎨 My Favorite Tools
 
 <div align="center">
 
-<img src="https://media.tenor.com/2roX3uxz_68AAAAC/toy-bonnie.gif" width="100"/>
-
-**CURRENTLY PLAYING:**
-
-`FIVE NIGHTS AT FREDDY'S 2`
-
-`PLAYER: YOU`
-
-`CHARACTER: TOY BONNIE`
-
-`LOCATION: THE PARTY ROOM`
+![Python](https://img.shields.io/badge/Python-BDE0FE?style=for-the-badge&logo=python&logoColor=477DAE)
+![HTML](https://img.shields.io/badge/HTML-FFC8DD?style=for-the-badge&logo=html5&logoColor=AD6685)
+![CSS](https://img.shields.io/badge/CSS-CDB4DB?style=for-the-badge&logo=css3&logoColor=775A9B)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFF1B6?style=for-the-badge&logo=javascript&logoColor=9A813E)
+![GitHub](https://img.shields.io/badge/GitHub-BDE0FE?style=for-the-badge&logo=github&logoColor=477DAE)
 
 </div>
 
-## 💻 MY TECH COLLECTION
+## 💜 My GitHub Statistics
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-4169E1?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-663399?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-4169E1?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-9370DB?style=for-the-badge&logo=javascript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-483D8B?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-191970?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=t0yb0nn1e&show_icons=true&theme=default&bg_color=F0F7FF&title_color=789BD8&icon_color=CDB4DB&text_color=62718A&border_color=CDB4DB"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=t0yb0nn1e&layout=compact&bg_color=F0F7FF&title_color=789BD8&text_color=62718A&border_color=CDB4DB"/>
 
 </div>
 
-## 💜 GITHUB STATISTICS
+## 🐰 A Little Message
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=6495ED&icon_color=9370DB&text_color=FFFFFF&border_color=4169E1&hide_border=false"/>
+*୨୧ Stay sweet, stay creative, and keep the music playing! ୨୧*
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=6495ED&text_color=FFFFFF&border_color=4169E1"/>
+**Toy Bonnie approves this profile. 💙**
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&background=0D1117&ring=4169E1&fire=9370DB&currStreakLabel=6495ED&border=4169E1" width="70%"/>
-
-</div>
-
-## 🌙 MY LITTLE CORNER
-
-- 🎮 Favorite game universe: Five Nights at Freddy's
-- 💙 Favorite animatronic: Toy Bonnie
-- 🎸 Music is always playing somewhere
-- ✨ Always learning something new
-- 🐰 Professional member of the Toy Bonnie fan club
-
-## 🎧 CURRENT VIBES
-
-<div align="center">
-
-<img src="https://media.tenor.com/2roX3uxz_68AAAAC/toy-bonnie.gif" width="150"/>
-
-*♪ The show must go on... ♪*
-
-`BLUE LIGHTS` • `PURPLE SKIES` • `ARCADE NIGHTS`
-
-</div>
-
----
-
-<div align="center">
-
-### 💙 THANK YOU FOR VISITING! 💜
-
-**Don't forget to wind up your music box...**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9370DB,50:4169E1,100:191970&height=120&section=footer"/>
-
-<sub>Made with 💙, a little purple magic, and lots of Toy Bonnie energy.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:CDB4DB,100:BDE0FE&height=120&section=footer"/>
 
 </div>
